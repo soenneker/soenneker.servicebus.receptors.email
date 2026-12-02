@@ -46,8 +46,8 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Email.Senders.Abstract" Version="11.0.242" />
-        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2127" />
-        <PackageReference Include="Soenneker.Flywheel.Core" Version="11.0.634" />
+        <PackageReference Include="Soenneker.Email.Senders.Abstract" Version="11.0.243" />
+        <PackageReference Include="Soenneker.ServiceBus.Receptor" Version="11.0.2129" />
+        <PackageReference Include="Soenneker.Flywheel.Core" Version="11.0.635" />
     </ItemGroup>
 </Project>
